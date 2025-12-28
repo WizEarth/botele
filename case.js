@@ -6,7 +6,8 @@ const { Telegraf } = require('telegraf');
 const yts = require('yt-search')
 const path = require('path')
 const { message } = require('telegraf/filters');
-
+const axios = require('axios');
+ const cheerio = require('cheerio');
 module.exports = client = async (client, ctx) => {
   try {
     const msg = ctx.message || ctx.callbackQuery?.message || {};
